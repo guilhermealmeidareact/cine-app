@@ -1,0 +1,38 @@
+.card {
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.poster {
+    width: 100%;
+    display: block;
+}
+
+.info {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.titulo {
+    font-size: 0.9rem;
+    color: #fff;
+}
+
+.ano {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.nota {
+    font-size: 0.85rem;
+    color: #f5c518;
+}
