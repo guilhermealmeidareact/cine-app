@@ -7,7 +7,7 @@
 .titulo {
     font-size: 1.5rem;
     margin-bottom: 24px;
-    color: #fff;
+    color: #ffffff;
 }
 
 .buscaBox {
@@ -25,17 +25,17 @@
     background-color: #1a1a1a;
     color: #fff;
     outline: none;
-    border: 1px solid transparent;
+    border: 1px solid #222;
     transition: border 0.2s;
 }
 
 .input:focus {
-    border-color: #e50914;
+    border-color: #3b82f6;
 }
 
 .botao {
     padding: 12px 24px;
-    background-color: #e50914;
+    background-color: #3b82f6;
     color: #fff;
     border: none;
     border-radius: 8px;
@@ -45,7 +45,7 @@
 }
 
 .botao:hover {
-    background-color: #b20710;
+    background-color: #2563eb;
 }
 
 .grid {
@@ -56,6 +56,6 @@
 
 .vazio {
     text-align: center;
-    color: #aaa;
+    color: #888;
     padding: 40px;
 }

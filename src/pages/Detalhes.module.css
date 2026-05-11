@@ -6,8 +6,8 @@
 
 .voltar {
     background: none;
-    border: 1px solid #e50914;
-    color: #e50914;
+    border: 1px solid #333;
+    color: #888;
     padding: 8px 16px;
     border-radius: 6px;
     cursor: pointer;
@@ -17,8 +17,8 @@
 }
 
 .voltar:hover {
-    background-color: #e50914;
-    color: #fff;
+    border-color: #3b82f6;
+    color: #3b82f6;
 }
 
 .conteudo {
@@ -40,10 +40,11 @@
 
 .info h1 {
     font-size: 2rem;
+    color: #ffffff;
 }
 
 .tagline {
-    color: #aaa;
+    color: #888;
     font-style: italic;
 }
 
@@ -51,11 +52,11 @@
     display: flex;
     gap: 20px;
     font-size: 0.95rem;
-    color: #f5c518;
+    color: #3b82f6;
 }
 
 .overview {
-    color: #ccc;
+    color: #888;
     line-height: 1.7;
     font-size: 1rem;
 }
@@ -67,8 +68,9 @@
 }
 
 .genero {
-    background-color: #e50914;
-    color: #fff;
+    background-color: #1a1a1a;
+    color: #3b82f6;
+    border: 1px solid #3b82f6;
     padding: 4px 12px;
     border-radius: 20px;
     font-size: 0.85rem;

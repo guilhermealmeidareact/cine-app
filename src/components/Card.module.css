@@ -1,13 +1,19 @@
 .card {
     background-color: #1a1a1a;
+    border: 1px solid #222;
     border-radius: 10px;
     overflow: hidden;
     cursor: pointer;
-    transition: transform 0.2s;
+    transition: all 0.2s;
+    transition: border-color 0.2s, transform 0.2s;
 }
 
 .card:hover {
-    transform: scale(1.05);
+    border-color: #3b82f6;
+    transform: scale(1.03);
+    position: relative;
+    z-index: 2;
+    transition: all 0.2s;
 }
 
 .poster {
@@ -24,15 +30,16 @@
 
 .titulo {
     font-size: 0.9rem;
-    color: #fff;
+    color: #ffffff;
+    font-weight: 600;
 }
 
 .ano {
     font-size: 0.8rem;
-    color: #aaa;
+    color: #888;
 }
 
 .nota {
     font-size: 0.85rem;
-    color: #f5c518;
+    color: #3b82f6;
 }
